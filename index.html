@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MARPLUPOWER – Energía eléctrica</title>
+<meta name="description" content="Alquiler de generadores de 15 a 350 kVA y servicio eléctrico 24/7 comercial, residencial e industrial en la península de Santa Elena, desde 2002.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0B1220;--panel:#131C2E;--line:#24304A;--ink:#F4F6FA;--soft:#C9D1E0;--mute:#AEB8CC;--acc:#FFB020;--acc2:#FFC857}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+a{color:var(--acc)}a:hover{color:var(--acc2)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px max(5vw,16px);max-width:1240px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font:700 22px 'Space Grotesk',sans-serif;letter-spacing:.04em;color:var(--ink);text-decoration:none}
+.logo span{color:var(--acc)}
+.nav nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{color:var(--soft);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}
+.nav nav a:hover,.nav nav a:focus-visible{color:var(--ink);background:var(--panel)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.pri{background:var(--acc);color:#0B1220}.btn.pri:hover{background:var(--acc2);color:#0B1220}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid #3A4866}.btn.sec:hover{border-color:var(--acc);color:var(--ink)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.eyebrow{color:var(--acc);font-weight:600;margin:0 0 14px}
+.hero h1{font-size:clamp(40px,5.6vw,68px);letter-spacing:-.02em}
+.hero p{color:var(--soft);font-size:18px;max-width:34em;margin:20px 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.pic{position:relative;aspect-ratio:5/3;border:1px solid var(--line);border-radius:22px;background:radial-gradient(circle at 60% 45%,#18233A 0,#0F1828 70%);overflow:hidden}
+.pic .art{position:absolute;inset:6% 4%;width:92%;height:88%;color:var(--acc)}
+.pic .tag{position:absolute;left:16px;bottom:14px;background:rgba(11,18,32,.85);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--soft)}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(32px,4vw,48px)}
+.spec{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.spec b{display:block;font:700 clamp(30px,3.6vw,42px) 'Space Grotesk',sans-serif;color:var(--acc);white-space:nowrap}
+.spec span{color:var(--soft)}
+h2{font-size:clamp(32px,4vw,46px);margin-bottom:12px}
+.lead{color:var(--soft);max-width:40em;margin:0 0 32px;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .mini{height:170px;position:relative;border-bottom:1px solid var(--line);background:#0F1828}
+.card .mini .art{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);color:var(--acc);opacity:.85}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:24px;color:var(--acc)}
+.card ul{margin:0;padding-left:20px;color:var(--soft)}
+.card li{margin:4px 0}
+.badge{align-self:flex-start;background:#1E2A42;color:var(--ink);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+.alt{background:#0E1626;border-block:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:10px 16px;color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.facts{display:grid;gap:14px}
+.fact{display:flex;gap:16px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.fact svg{flex:none;color:var(--acc)}
+.fact p{margin:2px 0 0;color:var(--soft)}
+.places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.place b{display:block;font-family:'Space Grotesk',sans-serif;font-size:19px}
+.place span{color:var(--mute);font-size:14px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#0B1220;border:1px solid #3A4866;border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--soft)}
+.check input{width:22px;height:22px;min-height:22px;flex:none;margin-top:2px;accent-color:var(--acc)}
+.err{color:#FF9A9A;font-size:14px;min-height:1em;margin:0}
+.ok{color:#9BE7B5}
+.contact-list{display:grid;gap:12px;margin-top:20px}
+.contact-list div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.contact-list b{font:700 20px 'Space Grotesk',sans-serif;white-space:nowrap}
+.contact-list span{display:block;color:var(--mute);font-size:14px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.float{position:fixed;right:16px;bottom:16px;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+@media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.specs{grid-template-columns:minmax(0,1fr)}.places{grid-template-columns:minmax(0,1fr)}.nav nav{display:none}.hero p{font-size:17px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="gen" viewBox="0 0 1000 600"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="60" y="470" width="880" height="58" rx="6"/><path d="M60 494h880M100 528v24M900 528v24M500 528v24"/><circle cx="860" cy="499" r="10"/><rect x="80" y="196" width="130" height="274" rx="8"/><path d="M98 222h94M98 238h94M98 254h94M98 270h94M98 286h94M98 302h94M98 318h94M98 334h94M98 350h94M98 366h94M98 382h94M98 398h94M98 414h94M98 430h94M98 446h94"/><path d="M210 250h12M210 420h12"/><rect x="222" y="250" width="318" height="200" rx="10"/><rect x="236" y="206" width="290" height="44" rx="6"/><path d="M250 214v32M286 214v32M322 214v32M358 214v32M394 214v32M430 214v32M466 214v32M502 214v32"/><rect x="300" y="136" width="130" height="58" rx="29"/><path d="M365 194v12"/><circle cx="290" cy="370" r="26"/><circle cx="290" cy="370" r="10"/><rect x="360" y="300" width="150" height="90" rx="6"/><path d="M380 320h110M380 345h110M380 370h110"/><path d="M526 228c40 0 50-20 60-60"/><rect x="560" y="108" width="190" height="48" rx="24"/><path d="M750 132h40"/><rect x="540" y="284" width="26" height="152" rx="4"/><rect x="566" y="270" width="290" height="180" rx="44"/><path d="M610 300v120M632 300v120M654 300v120M676 300v120M698 300v120M720 300v120M742 300v120M764 300v120M786 300v120"/><rect x="650" y="222" width="120" height="48" rx="6"/><path d="M800 222v-30M900 222v-30"/><rect x="780" y="70" width="140" height="122" rx="8"/><rect x="796" y="86" width="74" height="46" rx="4"/><circle cx="896" cy="98" r="8"/><circle cx="896" cy="124" r="8"/><path d="M800 158h100M800 176h60"/><path d="M250 450v20M500 450v20M610 450v20M820 450v20"/></g></symbol>
+    <symbol id="panel" viewBox="0 0 1000 600"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="290" y="90" width="420" height="440" rx="10"/><rect x="306" y="106" width="388" height="408" rx="6"/><rect x="40" y="110" width="230" height="400" rx="10"/><path d="M270 150h20M270 470h20"/><rect x="236" y="290" width="16" height="44" rx="4"/><path d="M320 140h360M320 490h360"/><path d="M330 170h340v56H330zM330 250h340v56H330zM330 330h340v56H330zM330 410h340v56H330z"/><path d="M360 170v56M374 170v56M404 170v56M418 170v56M448 170v56M462 170v56M492 170v56M506 170v56M536 170v56M550 170v56M580 170v56M594 170v56M624 170v56M638 170v56"/><path d="M360 250v56M374 250v56M404 250v56M418 250v56M448 250v56M462 250v56M492 250v56M506 250v56M536 250v56M550 250v56M580 250v56M594 250v56M624 250v56M638 250v56"/><path d="M360 330v56M374 330v56M404 330v56M418 330v56M448 330v56M462 330v56M492 330v56M506 330v56M536 330v56M550 330v56M580 330v56M594 330v56M624 330v56M638 330v56"/><path d="M360 410v56M374 410v56M404 410v56M418 410v56M448 410v56M462 410v56M492 410v56M506 410v56M536 410v56M550 410v56M580 410v56M594 410v56M624 410v56M638 410v56"/><path d="M400 530v40M460 530v40M520 530v40M580 530v40M400 90V30M480 90V20M560 90V30"/><path d="M710 200h120v-120h120M710 300h170M710 400h120v120h120"/><circle cx="950" cy="80" r="10"/><circle cx="880" cy="300" r="10"/><circle cx="950" cy="520" r="10"/><path d="M150 230l-34 60h30l-12 52 46-68h-32l16-44z"/></g></symbol>
+    <symbol id="ind" viewBox="0 0 1000 600"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="290" y="200" width="240" height="280" rx="10"/><rect x="270" y="180" width="280" height="24" rx="4"/><rect x="140" y="240" width="150" height="220" rx="6"/><rect x="530" y="240" width="150" height="220" rx="6"/><path d="M150 250v200M170 250v200M190 250v200M210 250v200M230 250v200M250 250v200M270 250v200M530 250v200M550 250v200M570 250v200M590 250v200M610 250v200M630 250v200M650 250v200"/><path d="M340 180v-50M410 180v-60M480 180v-50"/><path d="M328 130h24M328 145h24M328 160h24M398 120h24M398 138h24M398 156h24M468 130h24M468 145h24M468 160h24"/><path d="M340 80v50M410 70v50M480 80v50"/><rect x="330" y="290" width="160" height="90" rx="6"/><path d="M350 315h120M350 340h120M350 360h80"/><rect x="250" y="480" width="320" height="30" rx="4"/><path d="M270 510v30M550 510v30"/><rect x="760" y="380" width="160" height="110" rx="30"/><path d="M770 400v70M788 400v70M806 400v70M824 400v70M842 400v70M860 400v70M878 400v70M896 400v70"/><path d="M920 435h50M970 420v30"/><rect x="800" y="350" width="70" height="30" rx="4"/><path d="M760 490h160M780 490v40M900 490v40"/><path d="M835 350V250h-155"/><path d="M80 200l-34 60h30l-12 52 46-68h-32l16-44z"/></g></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#inicio" aria-label="MARPLUPOWER, inicio"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFB020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>MARPLU<span>POWER</span></a>
+    <nav aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#generadores">Generadores</a><a href="#cobertura">Cobertura</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn pri" href="https://wa.me/593967893794?text=Hola%20MARPLUPOWER%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="band"><div class="wrap">
+  <div class="hero">
+    <div>
+      <p class="eyebrow">Soluciones integrales en energía eléctrica · Santa Elena, desde 2002</p>
+      <h1>Toda su energía, una sola empresa.</h1>
+      <p>Alquiler de generadores y servicio eléctrico 24/7 para comercios, hogares e industrias en toda la península de Santa Elena. Contáctanos, tenemos una solución para ti.</p>
+      <div class="ctas">
+        <a class="btn pri" href="#contacto">Solicitar cotización</a>
+        <a class="btn sec" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+    <div class="pic"><svg class="art" aria-hidden="true"><use href="#gen"/></svg><div class="tag">Generadores de 15 a 350 kVA</div></div>
+  </div>
+  <div class="specs" aria-label="Datos técnicos">
+    <div class="spec"><b>15–350 kVA</b><span>Potencia disponible en alquiler</span></div>
+    <div class="spec"><b>1Φ · 3Φ</b><span>Monofásicos y trifásicos</span></div>
+    <div class="spec"><b>220–440 V</b><span>Tensiones de servicio</span></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="servicios"><div class="wrap">
+  <h2>Tres servicios, un solo responsable</h2>
+  <p class="lead">Obra, instalación, mantenimiento y reparación con profesionales de alto nivel técnico y amplia experiencia.</p>
+  <div class="cards">
+    <article class="card" id="generadores">
+      <div class="mini"><svg class="art" aria-hidden="true"><use href="#gen"/></svg></div>
+      <div class="body">
+        <h3>Generación eléctrica</h3>
+        <ul>
+          <li>Alquiler de generadores de 15 a 350 kVA, monofásicos y trifásicos de 220 a 440 V</li>
+          <li>Instalación de generadores</li>
+          <li>Mantenimiento preventivo y correctivo</li>
+          <li>Reparación integral de grupos electrógenos</li>
+        </ul>
+        <span class="badge">Para todo tipo de actividad y evento</span>
+      </div>
+    </article>
+    <article class="card">
+      <div class="mini"><svg class="art" aria-hidden="true"><use href="#panel"/></svg></div>
+      <div class="body">
+        <h3>Comercial y residencial</h3>
+        <ul>
+          <li>Obras eléctricas nuevas y ampliaciones</li>
+          <li>Instalación de sistemas eléctricos</li>
+          <li>Mantenimiento preventivo y correctivo</li>
+          <li>Reparación y atención de emergencias</li>
+        </ul>
+        <span class="badge">Servicio 24/7</span>
+      </div>
+    </article>
+    <article class="card">
+      <div class="mini"><svg class="art" aria-hidden="true"><use href="#ind"/></svg></div>
+      <div class="body">
+        <h3>Industrial</h3>
+        <ul>
+          <li>Obras eléctricas industriales y ampliaciones</li>
+          <li>Instalación de sistemas eléctricos industriales</li>
+          <li>Mantenimiento preventivo y correctivo</li>
+          <li>Reparación y atención de emergencias</li>
+        </ul>
+        <span class="badge">Servicio 24/7</span>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <h2>Para todos los sectores de la península</h2>
+    <p class="lead">Donde la energía no puede faltar, llegamos con el equipo y el personal adecuados.</p>
+    <div class="chips">
+      <span class="chip">Industria y procesadoras</span><span class="chip">Camaroneras y laboratorios</span><span class="chip">Construcción y obras</span><span class="chip">Hoteles y turismo</span><span class="chip">Eventos y espectáculos</span><span class="chip">Clínicas y salud</span><span class="chip">Comercios y oficinas</span><span class="chip">Hogares y edificios</span>
+    </div>
+  </div>
+  <div class="facts">
+    <div class="fact"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Desde 2002</b><p>Más de dos décadas impulsando el desarrollo de la península.</p></div></div>
+    <div class="fact"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Profesionales de alto nivel técnico</b><p>Personal con amplia experiencia en generación y sistemas eléctricos.</p></div></div>
+    <div class="fact"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg><div><b>Atención 24/7 en sistemas eléctricos</b><p>Emergencias comerciales, residenciales e industriales.</p></div></div>
+    <div class="fact"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><div><b>Estándar mundial, respaldo local</b><p>Trabajo con criterios técnicos de nivel internacional, cerca de usted.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="cobertura"><div class="wrap two">
+  <div>
+    <h2>Cobertura en toda la península</h2>
+    <p class="lead">Atendemos en los tres cantones de la provincia de Santa Elena y sus comunas.</p>
+    <div class="places">
+      <div class="place"><b>Santa Elena</b><span>Ballenita, Chanduy, Colonche, Manglaralto, Ayangue, Montañita, Olón</span></div>
+      <div class="place"><b>La Libertad</b><span>Centro y zonas comerciales e industriales</span></div>
+      <div class="place"><b>Salinas</b><span>Salinas, José Luis Tamayo, Anconcito, Punta Carnero</span></div>
+      <div class="place"><b>Comunas y zonas rurales</b><span>Camaroneras, granjas y laboratorios</span></div>
+    </div>
+  </div>
+  <div class="pic" style="aspect-ratio:auto;min-height:320px"><svg class="art" aria-hidden="true"><use href="#ind"/></svg><div class="tag">Sistemas eléctricos industriales</div></div>
+</div></section>
+
+<section class="band" id="contacto"><div class="wrap two">
+  <div>
+    <h2>Contáctanos, tenemos una solución para ti</h2>
+    <p class="lead">Cuéntenos qué necesita y le respondemos por WhatsApp con su cotización.</p>
+    <div class="contact-list">
+      <div><b>096 789 3794</b><span>Llamadas y WhatsApp</span></div>
+      <div><b>098 803 5633</b><span>Llamadas y WhatsApp</span></div>
+      <div><b>marplupower@gmail.com</b><span>Correo electrónico</span></div>
+    </div>
+  </div>
+  <form id="f" novalidate>
+    <label for="nombre">Nombre o empresa<input id="nombre" name="nombre" autocomplete="name" required></label>
+    <label for="cel">Celular<input id="cel" name="cel" type="tel" inputmode="tel" autocomplete="tel" placeholder="09…" required></label>
+    <label for="servicio">Servicio que necesita
+      <select id="servicio" name="servicio">
+        <option>Alquiler de generador</option>
+        <option>Instalación de generador</option>
+        <option>Mantenimiento o reparación de generador</option>
+        <option>Sistema eléctrico comercial o residencial</option>
+        <option>Sistema eléctrico industrial</option>
+        <option>Emergencia eléctrica</option>
+        <option>Otro</option>
+      </select></label>
+    <label for="lugar">Lugar<input id="lugar" name="lugar" placeholder="Cantón, comuna o dirección"></label>
+    <label for="detalle">Detalle (potencia, fecha, tipo de evento…)<textarea id="detalle" name="detalle"></textarea></label>
+    <label class="check"><input type="checkbox" id="acepto"> Acepto que MARPLUPOWER me contacte y me envíe información y ofertas.</label>
+    <p class="err" id="msg" role="status" aria-live="polite"></p>
+    <button class="btn pri" type="submit">Enviar por WhatsApp</button>
+    <p style="margin:0;color:var(--mute);font-size:14px">Se abrirá WhatsApp con su mensaje listo para enviar al 096 789 3794.</p>
+  </form>
+</div></section>
+</main>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <span>© MARPLUPOWER · Santa Elena, Ecuador · Desde 2002</span>
+  <span>096 789 3794 · 098 803 5633 · marplupower@gmail.com</span>
+</div></footer>
+
+<a class="btn pri float" href="https://wa.me/593967893794?text=Hola%20MARPLUPOWER%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>WhatsApp</a>
+
+<script>
+{
+  const f=document.getElementById('f'), msg=document.getElementById('msg');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const v=id=>document.getElementById(id).value.trim();
+    msg.className='err';
+    if(!v('nombre')||!v('cel')){msg.textContent='Escriba su nombre y su celular.';return;}
+    if(!document.getElementById('acepto').checked){msg.textContent='Marque la casilla de autorización para continuar.';return;}
+    const t=['Hola MARPLUPOWER, solicito información.','Nombre: '+v('nombre'),'Celular: '+v('cel'),'Servicio: '+v('servicio'),v('lugar')?'Lugar: '+v('lugar'):'',v('detalle')?'Detalle: '+v('detalle'):'','Autorizo que me contacten y me envíen ofertas.'].filter(Boolean).join('\n');
+    const url='https://wa.me/593967893794?text='+encodeURIComponent(t);
+    let link=document.getElementById('walink');
+    if(!link){link=document.createElement('a');link.id='walink';link.className='btn sec';link.target='_blank';link.rel='noopener';link.textContent='Abrir WhatsApp con mi mensaje';f.appendChild(link);}
+    link.href=url;
+    const w=window.open(url,'_blank','noopener');
+    msg.className='err ok';
+    msg.textContent=w?'Se abrió WhatsApp: solo pulse Enviar.':'Pulse el botón "Abrir WhatsApp con mi mensaje" para enviarlo.';
+  });
+}
+</script>
+</body>
+</html>
