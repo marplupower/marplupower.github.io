@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Emblema MARPLUPOWER: esfera cromada con anillo orbital dorado y rayo">
+<defs>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb020" stop-opacity=".55"/><stop offset=".55" stop-color="#ff7a00" stop-opacity=".12"/><stop offset="1" stop-color="#ff7a00" stop-opacity="0"/></radialGradient>
+<radialGradient id="sph" cx="36%" cy="30%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset=".18" stop-color="#d4dae2"/><stop offset=".45" stop-color="#6b7684"/><stop offset=".72" stop-color="#1c2430"/><stop offset=".9" stop-color="#3a4656"/><stop offset="1" stop-color="#8d99a8"/></radialGradient>
+<linearGradient id="chr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#aab3bf"/><stop offset=".5" stop-color="#2b3440"/><stop offset=".62" stop-color="#c9d1db"/><stop offset=".8" stop-color="#ffffff"/><stop offset="1" stop-color="#6b7684"/></linearGradient>
+<linearGradient id="gld" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4c9"/><stop offset=".3" stop-color="#ffb020"/><stop offset=".52" stop-color="#8a5200"/><stop offset=".72" stop-color="#ffcc4d"/><stop offset="1" stop-color="#fff1c1"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<circle cx="200" cy="200" r="198" fill="url(#glow)"/>
+<g transform="rotate(-22 200 200)"><ellipse cx="200" cy="200" rx="178" ry="50" fill="none" stroke="url(#gld)" stroke-width="7" opacity=".55"/></g>
+<circle cx="200" cy="200" r="122" fill="url(#sph)"/>
+<circle cx="200" cy="200" r="122" fill="none" stroke="url(#chr)" stroke-width="5"/>
+<ellipse cx="160" cy="140" rx="46" ry="26" fill="#ffffff" opacity=".45" transform="rotate(-30 160 140)"/>
+<g transform="rotate(-22 200 200)"><path d="M22 200 A178 50 0 0 0 378 200" fill="none" stroke="#ffb020" stroke-width="12" opacity=".5" filter="url(#blur)"/><path d="M22 200 A178 50 0 0 0 378 200" fill="none" stroke="url(#gld)" stroke-width="7"/></g>
+<path d="M234 62 L152 218 L202 218 L174 348 L270 172 L218 172 L258 62 Z" fill="#ff8a00" opacity=".6" filter="url(#blur)"/>
+<path d="M240 68 L158 224 L208 224 L180 354 L276 178 L224 178 L264 68 Z" fill="#2a1800"/>
+<path d="M234 62 L152 218 L202 218 L174 348 L270 172 L218 172 L258 62 Z" fill="url(#gld)" stroke="#fff6da" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M236 70 L168 206 L180 206 L244 70 Z" fill="#ffffff" opacity=".55"/>
+<circle cx="342" cy="96" r="12" fill="url(#sph)"/><circle cx="62" cy="300" r="8" fill="url(#sph)"/><circle cx="318" cy="330" r="5" fill="url(#sph)"/>
+</svg>
