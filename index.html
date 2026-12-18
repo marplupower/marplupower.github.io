@@ -126,6 +126,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
 footer a{color:var(--soft);text-decoration:none}footer a:hover{color:var(--acc)}
 .float{position:fixed;right:16px;bottom:16px;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 @media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}.cards,.steps{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1180px){
+  html{scroll-padding-top:116px}
+  .nav{padding-bottom:6px}
+  .nav nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -6px}
+  .nav nav::-webkit-scrollbar{display:none}
+  .nav nav a{flex:none;white-space:nowrap;padding:8px 10px;font-size:15px}
+}
 @media(max-width:600px){
   html{scroll-padding-top:116px}
   .card{scroll-margin-top:124px}
