@@ -30,7 +30,7 @@
 "telephone": ["+593967893794", "+593988035633"],
 "email": "marplupower@gmail.com",
 "foundingDate": "2002",
-"address": {"@type": "PostalAddress", "addressRegion": "Santa Elena", "addressCountry": "EC"},
+"address": {"@type": "PostalAddress", "streetAddress": "Km 2 vía Santa Elena–Guayaquil, Cdla. Eléctrica, diagonal a la urbanización El Portón", "addressLocality": "Santa Elena", "addressRegion": "Santa Elena", "addressCountry": "EC"},
 "areaServed": ["Santa Elena", "La Libertad", "Salinas"],
 "sameAs": ["https://www.facebook.com/profile.php?id=61598045259206","https://www.instagram.com/marplupower7/", "https://www.tiktok.com/@marplupower7"],
 "openingHours": "Mo-Su 00:00-23:59"
@@ -158,6 +158,7 @@ textarea{min-height:96px;resize:vertical}
 .social{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .social .btn{border-radius:14px}
 .social svg{color:var(--acc)}
+.vid{margin-top:clamp(40px,5vw,72px);align-items:center}.vid p{color:var(--soft);font-size:18px;margin:14px 0 24px}.vid video{display:block;width:min(100%,360px);height:auto;aspect-ratio:9/16;margin-inline:auto;border-radius:16px;border:1px solid var(--line);background:var(--bg)}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
 footer a{color:var(--soft);text-decoration:none}footer a:hover{color:var(--acc)}
@@ -200,6 +201,7 @@ footer{padding-bottom:88px!important}
 <symbol id="ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
 <symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></symbol>
 <symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-6.5 8-12a8 8 0 0 0-16 0c0 5.5 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></g></symbol>
 <symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
 </defs>
 </svg>
@@ -253,6 +255,14 @@ footer{padding-bottom:88px!important}
   <div class="mv">
     <article class="mision"><h3>Misión</h3><p>Dar continuidad eléctrica a los hogares, comercios e industrias de la península de Santa Elena mediante la reparación, el mantenimiento y el alquiler de generadores, con personal técnico de experiencia, respuesta oportuna y trabajo seguro.</p></article>
     <article><h3>Visión</h3><p>Seguir siendo la empresa líder en generadores eléctricos de la península de Santa Elena, reconocida por la confianza de sus clientes, la calidad técnica de su trabajo y la mejora constante de sus equipos y su personal.</p></article>
+  </div>
+  <div class="two vid">
+    <div>
+      <h2>Conózcanos en 42 segundos</h2>
+      <p>Quiénes somos, qué hacemos, dónde estamos y cómo contactarnos.</p>
+      <a class="btn pri" href="https://wa.me/593967893794?text=Hola%20MARPLUPOWER%2C%20vi%20su%20video%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+    <video controls playsinline preload="none" width="720" height="1280" poster="video/marplupower-presentacion.jpg" aria-label="Video de presentación de MARPLUPOWER, con textos en pantalla y música"><source src="video/marplupower-presentacion.mp4" type="video/mp4"></video>
   </div>
 </div></section>
 
@@ -399,6 +409,7 @@ footer{padding-bottom:88px!important}
 <a href="tel:+593967893794"><svg width="26" height="26" aria-hidden="true"><use href="#tel"/></svg><div><b>096 789 3794</b><span>Llamadas y WhatsApp</span></div></a>
 <a href="https://wa.me/593988035633?text=Hola%20MARPLUPOWER%2C%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener"><svg width="26" height="26" aria-hidden="true"><use href="#wa"/></svg><div><b>098 803 5633</b><span>Llamadas y WhatsApp</span></div></a>
 <a href="mailto:marplupower@gmail.com"><svg width="26" height="26" aria-hidden="true"><use href="#mail"/></svg><div><b>marplupower@gmail.com</b><span>Correo electrónico</span></div></a>
+<a href="https://maps.google.com/?q=-2.228528,-80.840652" target="_blank" rel="noopener"><svg width="26" height="26" aria-hidden="true"><use href="#pin"/></svg><div><b>Km 2 vía Santa Elena–Guayaquil</b><span>Cdla. Eléctrica, diagonal a la urbanización El Portón, Santa Elena. Ver en el mapa</span></div></a>
 </div>
 <div class="social" aria-label="Redes sociales">
 <a class="btn sec" href="https://www.facebook.com/profile.php?id=61598045259206" target="_blank" rel="me noopener"><svg width="22" height="22" aria-hidden="true"><use href="#fb"/></svg>Facebook</a>
